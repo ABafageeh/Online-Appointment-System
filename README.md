@@ -27,10 +27,6 @@ The Microsoft Project schedule was used to:
 2. Open `Online Appointment System.mpp` using Microsoft Project.
 3. Review the task list, Gantt chart, dependencies, resources, baseline, and critical path.
 
-## Project type
-
-University team project.
-
 ## Tools
 
 - Microsoft Project
